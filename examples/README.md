@@ -14,4 +14,4 @@ The steps of the [HTTP API quickstart](https://megido.io/docs/api/quickstart?utm
 
 Keep the key on your server: the API takes no calls from web pages. A registered account also creates keys in the [Megido portal](https://portal.megido.io/login?utm_source=github-examples&utm_medium=referral), under Keys and apps.
 
-Wherever you quote or show data from the API, give a link to https://megido.io. Every tool's arguments, answers and errors are in the [API reference](https://megido.io/docs/api?utm_source=github-examples&utm_medium=referral); the same calls are in the [Postman collection](../postman).
+Wherever you quote or show data from the API, give a link to https://megido.io. Every tool's arguments, answers and errors are in the [API reference](https://megido.io/docs/api?utm_source=github-examples&utm_medium=referral); the same calls are in the [Postman collection](https://www.postman.com/megido-io/megido-http-api).

@@ -109,7 +109,7 @@ Your code can call the same tools over plain HTTP at `https://api.megido.io/v1`,
 
 - [Quickstart](https://megido.io/docs/api/quickstart?utm_source=github&utm_medium=referral): the first calls in curl, Python and JavaScript.
 - [examples/](examples/): the same steps as scripts.
-- [postman/](postman/): a Postman collection of every call.
+- [Postman collection](https://www.postman.com/megido-io/megido-http-api) of every call, also as a file in [postman/](postman/).
 - [API reference](https://megido.io/docs/api?utm_source=github&utm_medium=referral), and the OpenAPI document at `https://api.megido.io/v1/openapi.json`.
 
 The tools of tasks are listed only to an organization with Megido agents. The same tools are available over an HTTP API: see the [API reference](https://megido.io/docs/api?utm_source=github&utm_medium=referral).

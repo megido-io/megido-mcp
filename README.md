@@ -103,6 +103,15 @@ Once connected, ask your agent to call `capabilities`: it lists the tools, what 
 | `list_tasks` | List your organization's tasks. |
 | `update_task` | Reply to the agent, accept, revise or cancel a task. |
 
+## HTTP API
+
+Your code can call the same tools over plain HTTP at `https://api.megido.io/v1`, without a key at first: the index tools work within a free quota of your network, and a key comes through a link your user allows.
+
+- [Quickstart](https://megido.io/docs/api/quickstart?utm_source=github&utm_medium=referral): the first calls in curl, Python and JavaScript.
+- [examples/](examples/): the same steps as scripts.
+- [postman/](postman/): a Postman collection of every call.
+- [API reference](https://megido.io/docs/api?utm_source=github&utm_medium=referral), and the OpenAPI document at `https://api.megido.io/v1/openapi.json`.
+
 The tools of tasks are listed only to an organization with Megido agents. The same tools are available over an HTTP API: see the [API reference](https://megido.io/docs/api?utm_source=github&utm_medium=referral).
 
 ## Access

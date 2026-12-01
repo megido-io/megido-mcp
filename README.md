@@ -24,7 +24,7 @@ This repository holds no server code. Megido is a hosted service: the MCP server
 
 Add the endpoint to your MCP client. On the sign-in you can create an account, sign in, or choose **Connect without registration** to start at once.
 
-**Claude**: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Megido&connectorUrl=https%3A%2F%2Fapi.megido.io%2Fmcp) opens Claude with Megido filled in: click **Add**, then **Connect**. By hand: Settings → Connectors → Add custom connector, with the endpoint above.
+**Claude**: [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Megido&connectorUrl=https%3A%2F%2Fapi.megido.io%2Fmcp) opens Claude with Megido filled in: click **Add**, then sign in on the Megido portal that opens. By hand: Settings → Connectors → Add custom connector, with the endpoint above.
 
 **ChatGPT**: Settings → Apps → Developer mode → **Create app**, with the endpoint above and OAuth. Custom connectors need a ChatGPT Business, Enterprise or Edu workspace whose admin allows developer mode; personal plans cannot add them.
 

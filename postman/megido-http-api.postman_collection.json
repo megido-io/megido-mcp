@@ -420,7 +420,7 @@
                 "usage"
               ]
             },
-            "description": "Report the calling organization's plan, the free quota it has left this calendar month and the day the quota renews, its balance, the credits its agents' tasks hold and what is left available to spend, the coverage it has left for the current calendar month, the per-call limits in force, how many projects it holds revealed and how many profile parts it currently holds. Free. Consult it before planning a wide search: coverage limits how many new entities you can see in a calendar month; the free quota and the available credits (the balance less what agents' tasks hold) limit what you can pay for. What the tools accept and charge for is in capabilities."
+            "description": "Report the calling organization's plan, the free quota it has left this calendar month (calls of the index tools, first-seen niches and projects, and lookup misses) and the day the quota renews, its balance, the credits its agents' tasks hold and what is left available to spend, the coverage it has left for the current calendar month, the per-call limits in force, how many projects it holds revealed and how many profile parts it currently holds. Free. Consult it before planning a wide search: coverage limits how many new entities you can see in a calendar month; the free quota and the available credits (the balance less what agents' tasks hold) limit what you can pay for. What the tools accept and charge for is in capabilities."
           },
           "response": []
         },
@@ -558,7 +558,7 @@
                 "get_cohort"
               ]
             },
-            "description": "Open one niche: its gloss with labeling confidence, size, the distribution of its members over quality index bands, scale bands, growth bands, countries and site types in whole percents, its position in the hierarchy — parent, children, neighboring niches — and a stable sample of member projects as cards. Opening the niche itself spends no coverage; every parent, child, neighbor and sample member shown to your organization for the first time this calendar month costs the first-seen price on top of the base price and spends one unit of coverage, so ask only for the parts you need. Use the hierarchy to widen or narrow the market definition instead of searching again. It takes a niche id: to find a niche by words or by conditions use search_cohorts."
+            "description": "Open one niche: its gloss with labeling confidence, size, the distribution of its members over quality index bands, scale bands, growth bands, countries and site types in whole percents, its position in the hierarchy — parent, children, neighboring niches — and a stable sample of member projects as cards. Opening the niche itself spends no coverage; every parent, child, neighbor and sample member shown to your organization for the first time this calendar month costs the first-seen price on top of the base price and spends one unit of coverage, so ask only for the parts you need. Use the hierarchy to widen or narrow the market definition instead of searching again. It takes a niche id: to find a niche by words or by conditions use search_cohorts. With country, the distributions count only the core members of those countries."
           },
           "response": []
         },
